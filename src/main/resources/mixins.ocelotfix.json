@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.github.vedxyz.ocelotfix.mixin",
+  "refmap": "mixins.ocelotfix.refmap.json",
+  "mixins": [
+    "OcelotMixin"
+  ]
+}
